@@ -1,0 +1,66 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "page": "Home",
+      "auth": false,
+      "navLabel": "首页",
+      "pageThemeColor": "#6366f1",
+      "navGroup": "primary"
+    },
+    {
+      "path": "/cases",
+      "page": "Cases",
+      "auth": false,
+      "navLabel": "案例",
+      "pageThemeColor": "#a855f7",
+      "navGroup": "primary"
+    },
+    {
+      "path": "/about",
+      "page": "About",
+      "auth": false,
+      "navLabel": "关于我们",
+      "pageThemeColor": "#6366f1",
+      "navGroup": "primary"
+    },
+    {
+      "path": "/contact",
+      "page": "Contact",
+      "auth": false,
+      "navLabel": "联系我们",
+      "pageThemeColor": "#06b6d4",
+      "navGroup": "primary"
+    }
+  ],
+  "layout": {
+    "header": {
+      "logo": "AI漫剧",
+      "showUserName": false,
+      "showLogout": false,
+      "navItems": [
+        {
+          "label": "首页",
+          "path": "/"
+        },
+        {
+          "label": "案例",
+          "path": "/cases"
+        },
+        {
+          "label": "关于我们",
+          "path": "/about"
+        },
+        {
+          "label": "联系我们",
+          "path": "/contact"
+        }
+      ]
+    },
+    "footer": {
+      "text": "© 2026 AI漫剧制作平台"
+    }
+  },
+  "homePath": "/",
+  "theme": "dark"
+}

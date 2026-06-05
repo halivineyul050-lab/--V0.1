@@ -1,0 +1,28 @@
+{
+  "BaseTools": {
+    "name": "BaseTools",
+    "type": "frontend",
+    "version": "1.0.0",
+    "files": [
+      "src/base_util/index.ts",
+      "src/base_util/runtime.ts",
+      "src/base_util/storage.ts",
+      "src/base_util/time.ts",
+      "src/base_util/ui.ts"
+    ],
+    "writableFiles": [],
+    "appliedAt": "2026-05-25T03:52:21.891Z",
+    "updatedAt": "2026-05-25T03:52:21.891Z"
+  },
+  "HttpClient": {
+    "name": "HttpClient",
+    "type": "frontend",
+    "version": "0.0.0",
+    "files": [
+      "src/http/index.ts"
+    ],
+    "writableFiles": [],
+    "appliedAt": "2026-05-25T03:52:21.891Z",
+    "updatedAt": "2026-05-25T03:52:21.891Z"
+  }
+}
